@@ -1,1 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Terms of Service — Prism Bot</title>
+  <meta name="description" content="Terms of Service for Prism, a Discord moderation, security, leveling, ticketing, and community management bot." />
+  <style>
+    :root {
+      --bg: #0b0d17;
+      --surface: #121526;
+      --surface-alt: #181c31;
+      --border: #252b47;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --heading: #f8fafc;
+      --violet: #7c3aed;
+      --cyan: #06b6d4;
+      --magenta: #ec4899;
+      --gold: #facc15;
+      --prism-gradient: linear-gradient(90deg, #ef4444, #f97316, #facc15, #10b981, #06b6d4, #3b82f6, #7c3aed, #ec4899);
+    }
 
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 12% 0%, rgba(124, 58, 237, 0.16), transparent 42%),
+        radial-gradient(circle at 88% 8%, rgba(236, 72, 153, 0.12), transparent 40%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .prism-bar {
+      height: 4px;
+      width: 100%;
+      background: var(--prism-gradient);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    header {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 28px 24px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--heading);
+      font-weight: 800;
+      font-size: 1.25rem;
+      letter-spacing: 0.08em;
+    }
+
+    nav {
+      display: flex;
+      gap: 10px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      transition: all 0.15s ease;
+    }
+
+    nav a:hover {
+      color: var(--heading);
+      background: var(--surface);
+      border-color: var(--border);
+    }
+
+    nav a.active {
+      color: var(--heading);
+      background: rgba(124, 58, 237, 0.18);
+      border-color: rgba(124, 58, 237, 0.55);
+    }
+
+    main {
+      max-width: 920px;
+      margin: 18px auto 64px;
+      padding: 0 24px;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      background: rgba(250, 204, 21, 0.1);
+      border: 1px solid rgba(250, 204, 21, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      color: var(--heading);
+      line-height: 1.2;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px 30px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.22rem;
+      color: var(--heading);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2::before {
+      content: "";
+      width: 4px;
+      height: 1.15em;
+      border-radius: 4px;
+      background: var(--prism-gradient);
+      display: inline-block;
+    }
+
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+    }
+
+    li { margin-bottom: 7px; }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: #c4b5fd;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    .callout {
+      background: rgba(250, 204, 21, 0.08);
+      border: 1px solid rgba(250, 204, 21, 0.3);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 0.95rem;
+    }
+
+    a { color: #38bdf8; }
+    a:hover { color: #7dd3fc; }
+
+    footer {
+      max-width: 920px;
+      margin: 0 auto 48px;
+      padding: 0 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    @media (max-width: 640px) {
+      .hero, section { padding: 20px; }
+      h1 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="prism-bar"></div>
+
+  <header>
+    <a class="brand" href="terms.html">
+      <svg width="30" height="30" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="pg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#EC4899" />
+            <stop offset="33%" stop-color="#7C3AED" />
+            <stop offset="66%" stop-color="#06B6D4" />
+            <stop offset="100%" stop-color="#FACC15" />
+          </linearGradient>
+        </defs>
+        <polygon points="50,6 89,28 89,72 50,94 11,72 11,28" stroke="url(#pg)" stroke-width="8" fill="rgba(124,58,237,0.12)" />
+        <polygon points="50,24 73,37 73,63 50,76 27,63 27,37" stroke="url(#pg)" stroke-width="5" fill="none" />
+      </svg>
+      PRISM
+    </a>
+    <nav>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html" class="active">Terms of Service</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <span class="badge">Agreement</span>
+      <h1>Terms of Service</h1>
+      <p class="meta">Effective Date: December 29, 2026 &nbsp;•&nbsp; Applies to the <strong>Prism</strong> Discord Application</p>
+    </div>
+
+    <section>
+      <h2>1. Acceptance of Terms</h2>
+      <p>
+        By inviting, authorizing, configuring, or interacting with the <strong>Prism</strong> Discord bot ("Prism", "the Bot", "we", "our"),
+        you agree to be bound by these Terms of Service and our <a href="privacy.html">Privacy Policy</a>. If you are adding Prism
+        to a Discord server, you confirm that you have the authority to do so on behalf of that server.
+      </p>
+      <p>
+        All use of Prism must also comply with <a href="https://discord.com/terms" target="_blank" rel="noopener">Discord's Terms of Service</a>
+        and <a href="https://discord.com/guidelines" target="_blank" rel="noopener">Discord's Community Guidelines</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Description of Service</h2>
+      <p>
+        Prism provides server moderation, logging, automated protection, welcome cards, self-roles, embed building,
+        media-only filters, leveling and rank cards, custom prefix aliases, sprite emotes, and optional Pro modules
+        (ticketing, staff applications, temporary voice channels, anti-raid protection, giveaways, staff search, expanded cosmetics,
+        and per-server white-label branding).
+      </p>
+      <p>
+        Features may be added, modified, or retired over time to maintain performance, security, and compatibility with the Discord API.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Acceptable Use</h2>
+      <p>You agree not to use Prism to:</p>
+      <ul>
+        <li>Violate any applicable law or Discord's Terms of Service or Community Guidelines.</li>
+        <li>Harass, dox, spam, raid, or abuse other Discord users or servers.</li>
+        <li>Intentionally exploit bugs, bypass rate limits, spam slash commands or prefix triggers, or disrupt Prism's infrastructure.</li>
+        <li>Attempt to bypass licensing checks, forge payment references in <code>/pro</code>, or access Pro features without authorization.</li>
+        <li>Upload illegal, harmful, or infringing artwork via Welcome Backgrounds, Embeds, Giveaways, or White-Label Branding.</li>
+      </ul>
+      <p>
+        Server administrators are solely responsible for the messages, embeds, auto-moderation rules, giveaways, and moderation
+        actions configured or executed with Prism inside their servers.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Prism Core (Free) &amp; Prism Pro Licenses</h2>
+      <ul>
+        <li><strong>Core Plan:</strong> Free to use on eligible Discord servers with access to Prism's core moderation, logging, community, and starter customization modules.</li>
+        <li><strong>Pro Plan:</strong> Optional paid server upgrade unlocking Pro modules, expanded sprite emotes, signature Rank Card art packs, and higher custom alias limits.</li>
+        <li><strong>Activation:</strong> Pro licenses are tied to a specific Discord Server ID and are activated once payment clears via the third-party checkout link provided in <code>/pro</code>.</li>
+        <li><strong>Transfers &amp; Refunds:</strong> Because Pro unlocks digital features immediately upon activation, payments are generally non-refundable except where required by law or in the event of a billing error. Server transfers may be requested through our support team at our discretion.</li>
+      </ul>
+      <div class="callout">
+        <strong>Third-Party Checkout:</strong> Payments are processed by external checkout providers (such as Stripe, Ko-fi, or PayPal)
+        under their own terms and privacy policies. Prism is not affiliated with or endorsed by Discord Inc.
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Intellectual Property</h2>
+      <p>
+        Prism's source code, interlocking hexagonal logo, Obsidian Light-Sprite mascot artwork, and built-in Rank Card designs
+        remain the intellectual property of Prism's creator. Server administrators retain ownership of custom images, text,
+        and configuration content they upload to their own servers.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Availability &amp; Limitation of Liability</h2>
+      <p>
+        Prism is provided <strong>"as is"</strong> and <strong>"as available"</strong> without warranties of any kind,
+        whether express or implied. While we work to keep Prism reliable, we do not guarantee uninterrupted uptime,
+        zero data loss, or immunity from Discord API outages or rate limits.
+      </p>
+      <p>
+        To the maximum extent permitted by law, Prism's developers shall not be liable for any indirect, incidental,
+        or consequential damages arising from your use of, or inability to use, the Bot—including accidental moderation
+        actions, misconfigured permissions, or server outages.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Termination &amp; Access Revocation</h2>
+      <p>
+        You may stop using Prism at any time by kicking the Bot from your server. We reserve the right to revoke a server's
+        Pro license, restrict access, or remove Prism from any server that violates these Terms, abuses the service,
+        or engages in chargeback fraud—without notice or refund.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Changes &amp; Contact</h2>
+      <p>
+        We may revise these Terms from time to time. The latest version will always be available at this URL with the
+        updated Effective Date. Questions, refund inquiries, or abuse reports can be sent to:
+      </p>
+      <ul>
+        <li><strong>Support Server:</strong> <a href="https://discord.gg/5QS5CruhY" target="_blank" rel="noopener">https://discord.gg/5QS5CruhY</a></li>
+        <li><strong>Email:</strong> <a href="prismaticsupport@gmail.com">prismaticsupport@gmail.com</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    ◈ Prism Bot &nbsp;•&nbsp; Not affiliated with or endorsed by Discord Inc. &nbsp;•&nbsp;
+    <a href="privacy.html">Privacy Policy</a>
+  </footer>
+</body>
+</html>
