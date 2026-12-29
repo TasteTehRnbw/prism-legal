@@ -1,1 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Prism Bot</title>
+  <meta name="description" content="Privacy Policy for Prism, a Discord moderation, security, leveling, ticketing, and community management bot." />
+  <style>
+    :root {
+      --bg: #0b0d17;
+      --surface: #121526;
+      --surface-alt: #181c31;
+      --border: #252b47;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --heading: #f8fafc;
+      --violet: #7c3aed;
+      --cyan: #06b6d4;
+      --magenta: #ec4899;
+      --gold: #facc15;
+      --emerald: #10b981;
+      --prism-gradient: linear-gradient(90deg, #ef4444, #f97316, #facc15, #10b981, #06b6d4, #3b82f6, #7c3aed, #ec4899);
+    }
 
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 12% 0%, rgba(124, 58, 237, 0.16), transparent 42%),
+        radial-gradient(circle at 88% 8%, rgba(6, 182, 212, 0.13), transparent 40%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .prism-bar {
+      height: 4px;
+      width: 100%;
+      background: var(--prism-gradient);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    header {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 28px 24px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--heading);
+      font-weight: 800;
+      font-size: 1.25rem;
+      letter-spacing: 0.08em;
+    }
+
+    nav {
+      display: flex;
+      gap: 10px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      transition: all 0.15s ease;
+    }
+
+    nav a:hover {
+      color: var(--heading);
+      background: var(--surface);
+      border-color: var(--border);
+    }
+
+    nav a.active {
+      color: var(--heading);
+      background: rgba(124, 58, 237, 0.18);
+      border-color: rgba(124, 58, 237, 0.55);
+    }
+
+    main {
+      max-width: 920px;
+      margin: 18px auto 64px;
+      padding: 0 24px;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--cyan);
+      background: rgba(6, 182, 212, 0.12);
+      border: 1px solid rgba(6, 182, 212, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      color: var(--heading);
+      line-height: 1.2;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px 30px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.22rem;
+      color: var(--heading);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2::before {
+      content: "";
+      width: 4px;
+      height: 1.15em;
+      border-radius: 4px;
+      background: var(--prism-gradient);
+      display: inline-block;
+    }
+
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+    }
+
+    li { margin-bottom: 7px; }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: #c4b5fd;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    .callout {
+      background: rgba(16, 185, 129, 0.08);
+      border: 1px solid rgba(16, 185, 129, 0.32);
+      border-left: 4px solid var(--emerald);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 0.95rem;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 12px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-alt);
+      color: var(--heading);
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    a { color: #38bdf8; }
+    a:hover { color: #7dd3fc; }
+
+    footer {
+      max-width: 920px;
+      margin: 0 auto 48px;
+      padding: 0 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    @media (max-width: 640px) {
+      .hero, section { padding: 20px; }
+      h1 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="prism-bar"></div>
+
+  <header>
+    <a class="brand" href="privacy.html">
+      <svg width="30" height="30" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="pg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#EC4899" />
+            <stop offset="33%" stop-color="#7C3AED" />
+            <stop offset="66%" stop-color="#06B6D4" />
+            <stop offset="100%" stop-color="#FACC15" />
+          </linearGradient>
+        </defs>
+        <polygon points="50,6 89,28 89,72 50,94 11,72 11,28" stroke="url(#pg)" stroke-width="8" fill="rgba(124,58,237,0.12)" />
+        <polygon points="50,24 73,37 73,63 50,76 27,63 27,37" stroke="url(#pg)" stroke-width="5" fill="none" />
+      </svg>
+      PRISM
+    </a>
+    <nav>
+      <a href="privacy.html" class="active">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <span class="badge">Legal &amp; Data Transparency</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: December 29, 2026 &nbsp;•&nbsp; Applies to the <strong>Prism</strong> Discord Application</p>
+    </div>
+
+    <section>
+      <h2>1. Overview</h2>
+      <p>
+        This Privacy Policy explains what information the <strong>Prism</strong> Discord bot ("Prism", "we", "our") collects,
+        how that information is used and stored, how long it is retained, and how Discord server administrators and end users
+        can request data removal.
+      </p>
+      <p>
+        Prism operates strictly on an opt-in, module-by-module basis. Server administrators control which features are enabled
+        via <code>/setup</code>, and disabled modules do not actively record feature data.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Data We Collect &amp; PostgreSQL Storage</h2>
+      <p>
+        Prism stores operational data in a private, access-controlled PostgreSQL database hosted on Railway. Below is a complete
+        breakdown of every database table Prism maintains and why each exists:
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature Category</th>
+              <th>PostgreSQL Table(s)</th>
+              <th>Data Stored</th>
+              <th>Retention</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Server Config &amp; Licensing</strong></td>
+              <td>
+                <code>guild_licenses</code>, <code>guild_modules</code>, <code>server_config</code>,
+                <code>guild_permitted_roles</code>, <code>guild_safe_channels</code>,
+                <code>guild_log_ignored_channels</code>, <code>guild_exempt_categories</code>,
+                <code>guild_invite_whitelist</code>, <code>guild_link_whitelist</code>,
+                <code>guild_banned_emojis</code>, <code>guild_banned_words</code>
+              </td>
+              <td>Server IDs, channel/role IDs, module toggles, protection rules, allowlists, and plan status.</td>
+              <td>Until cleared by an admin or removed upon deletion request.</td>
+            </tr>
+            <tr>
+              <td><strong>Moderation &amp; Security</strong></td>
+              <td>
+                <code>mod_cases</code>, <code>mod_notes</code>, <code>server_bans</code>, <code>antiraid_config</code>
+              </td>
+              <td>User IDs, moderator IDs, usernames (for ban sync), case reasons, durations, internal staff notes, and verification/raid settings.</td>
+              <td>Until deleted via <code>/case_delete</code>, <code>/note delete</code>, unban, or deletion request.</td>
+            </tr>
+            <tr>
+              <td><strong>Delete Logging (Message Cache)</strong></td>
+              <td><code>message_logs</code></td>
+              <td>Message ID, server ID, channel ID, author ID, author username, message text, and attachment URLs—collected <em>only</em> when Server Logging is ON, a Delete Log channel is assigned, and the channel is not ignored.</td>
+              <td><strong>Automatically pruned after 30 days.</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Leveling &amp; Rank Cards</strong></td>
+              <td>
+                <code>leveling_config</code>, <code>level_rewards</code>, <code>user_levels</code>,
+                <code>user_rank_cosmetics</code>
+              </td>
+              <td>User IDs, XP totals, level, message count, voice minutes, milestone role IDs, and equipped card cosmetics.</td>
+              <td>Until reset via <code>/level reset</code>, <code>/level reset_server</code>, or deletion request.</td>
+            </tr>
+            <tr>
+              <td><strong>Support Tickets</strong></td>
+              <td>
+                <code>ticket_settings</code>, <code>ticket_panels</code>, <code>tickets</code>
+              </td>
+              <td>Ticket metadata (channel/thread ID, opener ID, claimer ID, priority, status, close reason, and optional 1–5 star rating/comment). HTML transcripts are generated on close and sent directly to Discord—not stored in the database.</td>
+              <td>Metadata retained for server stats &amp; staff search until deletion request.</td>
+            </tr>
+            <tr>
+              <td><strong>Staff Applications</strong></td>
+              <td>
+                <code>application_forms</code>, <code>applications</code>, <code>application_drafts</code>
+              </td>
+              <td>Custom form questions, submitted applicant answers, applicant ID, staff vote IDs, reviewer decision notes, and in-progress multi-page drafts.</td>
+              <td>In-progress <code>application_drafts</code> are <strong>automatically pruned after 24 hours</strong>; submitted apps retained until deletion request.</td>
+            </tr>
+            <tr>
+              <td><strong>Community, Voice &amp; Utility</strong></td>
+              <td>
+                <code>welcome_config</code> (incl. optional custom background image), <code>role_menus</code>,
+                <code>media_only_rules</code>, <code>giveaway_settings</code>, <code>giveaways</code>,
+                <code>giveaway_entries</code>, <code>temp_voice_hubs</code>, <code>temp_voice_channels</code>,
+                <code>search_config</code>, <code>guild_prefixes</code>, <code>guild_command_aliases</code>
+              </td>
+              <td>Channel/role/message IDs, giveaway entry user IDs and weights, custom prefixes/aliases, and active temporary voice channel ownership.</td>
+              <td><code>temp_voice_channels</code> are deleted immediately when empty; configs kept until removed by admins or deletion request.</td>
+            </tr>
+            <tr>
+              <td><strong>Pro Activation Requests</strong></td>
+              <td><code>pro_requests</code></td>
+              <td>Server ID, server name, requesting admin's user ID, selected plan label, user-submitted payment reference, and approval status.</td>
+              <td>Retained for billing verification &amp; license audit history.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <strong>No Financial Credentials Stored:</strong> Prism never collects or stores credit card numbers, bank details,
+        or passwords. Optional Pro payments are processed entirely by third-party payment providers; Prism only records the
+        server ID and payment reference you voluntarily submit via <code>/pro</code> to activate your license.
+      </div>
+    </section>
+
+    <section>
+      <h2>3. How Prism Uses Discord Privileged Intents</h2>
+      <ul>
+        <li>
+          <strong>Message Content Intent:</strong> Used strictly for user-facing server moderation, protection, and customization
+          features—including Delete/Edit logging (when enabled by server admins), invite/banned-emoji filtering, Media-Only
+          channel enforcement, Staff Search Channel lookups, custom server prefix aliases (<code>/alias</code>), and on-demand
+          staff message translation. Prism does not use message content for AI training, advertising, profiling, or resale.
+        </li>
+        <li>
+          <strong>Server Members Intent:</strong> Used for Welcome Cards, join auto-roles, Member Join/Leave logs,
+          Anti-Raid join-spike detection and Verification Gates, role rewards in Leveling, and staff member lookups.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Third-Party Services &amp; Data Sharing</h2>
+      <p>We do <strong>not</strong> sell, rent, or trade user or server data to any third party. Limited data is transmitted only as needed to run core features:</p>
+      <ul>
+        <li><strong>Discord API &amp; CDN:</strong> To deliver commands, embeds, files, and fetch member avatars for Welcome and Rank Cards.</li>
+        <li><strong>Railway (Hosting &amp; PostgreSQL):</strong> Infrastructure provider hosting the bot runtime and encrypted database.</li>
+        <li><strong>Google Translate (On-Demand Only):</strong> When staff explicitly invoke Prism's translation tools, selected message text is sent for real-time English translation and is not persisted by Prism.</li>
+        <li><strong>Twemoji CDN &amp; Google Noto Fonts:</strong> Static emoji PNGs and font files cached locally to render Welcome and Rank Cards without transmitting user identities.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Data Security &amp; Automatic Retention</h2>
+      <ul>
+        <li>Database connections are encrypted in transit and restricted to the bot service via private credentials.</li>
+        <li><code>message_logs</code> are automatically purged on a daily schedule once records exceed <strong>30 days</strong>.</li>
+        <li><code>application_drafts</code> are automatically purged once inactive for <strong>24 hours</strong>.</li>
+        <li>Transient in-memory caches (anti-spam buckets, join-spike sliding windows, and audit log hints) reset automatically and are never written to disk.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Your Rights &amp; Data Deletion Requests</h2>
+      <p>
+        Server administrators can delete most data directly inside Discord at any time using built-in commands
+        (<code>/case_delete</code>, <code>/note delete</code>, <code>/level reset</code>, <code>/level reset_server</code>,
+        <code>/alias remove</code>, and <code>/setup</code> clear controls).
+      </p>
+      <p>
+        Any user or server owner may request a full export or permanent deletion of their stored data (including removing all
+        records associated with a User ID or Server ID) by contacting us:
+      </p>
+      <ul>
+        <li><strong>Support Server:</strong> <a href="https://discord.gg/5QS5CruhY" target="_blank" rel="noopener">https://discord.gg/5QS5CruhY</a></li>
+        <li><strong>Email:</strong> <a href="mailto:prismaticsupport@gmail.com">prismaticsupport@gmail.com</a></li>
+      </ul>
+      <p>Verified deletion requests are fulfilled within <strong>30 days</strong> (typically within 72 hours).</p>
+    </section>
+
+    <section>
+      <h2>7. Children's Privacy</h2>
+      <p>
+        Prism is designed for use solely on Discord and is not directed toward children under the minimum age required by
+        <a href="https://discord.com/terms" target="_blank" rel="noopener">Discord's Terms of Service</a> (13+, or higher where required by local law).
+        If you believe data from an underage user has been stored, contact us and we will promptly remove it.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy as new modules or Discord platform requirements are introduced. Updates take effect
+        when posted on this page with a revised Effective Date. Continued use of Prism constitutes acceptance of the updated policy.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    ◈ Prism Bot &nbsp;•&nbsp; Not affiliated with or endorsed by Discord Inc. &nbsp;•&nbsp;
+    <a href="terms.html">Terms of Service</a>
+  </footer>
+</body>
+</html>
